@@ -1,0 +1,16 @@
+{
+  "name": "aakhri-sipahi-online",
+  "version": "1.0.0",
+  "description": "Aakhri Sipahi 3D Battle Royale - 50-Player Authoritative Online Multiplayer Server with Friends & Party System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
