@@ -271,7 +271,7 @@ svg{display:block}
 <div id="opts" hidden><button id="fx">Shadows: ON</button><button id="tod">Time: DAY</button><button id="gfx">Graphics: HIGH</button><button id="cam">Camera 1</button><button id="ani">Anime: OFF</button><button id="snd">Sound: ON</button><button id="rotbtn">Rotate Screen</button></div>
 <div id="banner" hidden></div><div id="turnmsg" hidden><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="20" width="22" height="38" rx="4" fill="none" stroke="#fff" stroke-width="3" opacity=".4"/><rect x="22" y="38" width="38" height="22" rx="4" fill="none" stroke="#ffc83d" stroke-width="3"/><path d="M36 8c11 1 18 9 19 19m0 0l-7-5m7 5l5-7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><h1>Rotate your phone</h1><p>This game plays in landscape.</p><button id="turn" type="button">Rotate Screen</button></div>
 <div id="menu">
-<div id="logo">AAKHRI<em>SIPAHI</em></div>
+<div id="logo">SHADOW<em>STRIKE</em></div>
 <div id="money"><span><i class="coin"></i><em id="coinsv" style="font-style:normal">00</em></span><span><i class="aura"></i><em id="aurav" style="font-style:normal">0</em></span><span id="lvlpill">LVL <em id="lvlv" style="font-style:normal">1</em> &bull; <em id="titlev" style="font-style:normal">One Erold</em></span></div>
 <button id="rotlob" type="button" aria-label="Rotate Screen" title="Rotate Screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></button>
 <div id="topic"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 11h36v26H6zM6 13l18 14 18-14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="15" r="8" fill="currentColor"/><circle cx="34" cy="17" r="6" fill="currentColor"/><path d="M3 42c0-22 30-22 30 0zM30 27c10-4 17 3 16 15H36z" fill="currentColor"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8M10 10l6 6M32 32l6 6M38 10l-6 6M16 32l-6 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/></svg><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 18c11-11 27-11 38 0M11 26c8-8 18-8 26 0M17 33c4-4 10-4 14 0" fill="none" stroke="#3ee05a" stroke-width="5" stroke-linecap="round"/><circle cx="24" cy="40" r="3.5" fill="#3ee05a"/></svg></div>
@@ -1546,7 +1546,7 @@ const MP = {
       this.connect(true);
       setTimeout(fn, 450);
     };
-    m.querySelector('#mpguest').onclick = () => connectAnd(() => this.send('auth_guest', { name: m.querySelector('#mpname').value || ('Sipahi' + (Math.random()*999|0)), hero: pickH }));
+    m.querySelector('#mpguest').onclick = () => connectAnd(() => this.send('auth_guest', { name: m.querySelector('#mpname').value || ('Shadow' + (Math.random()*999|0)), hero: pickH }));
     m.querySelector('#mpreg').onclick = () => connectAnd(() => this.send('auth_register', { name: m.querySelector('#mpname').value, password: m.querySelector('#mppass').value, hero: pickH }));
     m.querySelector('#mplogin').onclick = () => connectAnd(() => this.send('auth_login', { name: m.querySelector('#mpname').value, password: m.querySelector('#mppass').value }));
   },
